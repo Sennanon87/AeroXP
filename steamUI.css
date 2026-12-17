@@ -51,6 +51,12 @@
     pointer-events: none !important;
 }
 
+/*fix new bg*/
+
+._4jbG0oe2QO4- {
+    background: transparent !important;
+}
+
 /**/
 
 /*hide new tool tooltips*/
